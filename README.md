@@ -1,2 +1,2 @@
 # RedClip
-liteweight non BS clipping software
+lightweight non BS clipping software
